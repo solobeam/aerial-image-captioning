@@ -87,8 +87,6 @@ python -m captioning.evaluate
 
 При первой полной проверке загрузится [UCM-Captions](https://huggingface.co/datasets/caglarmert/UCM-captions/tree/393e3704f8b004c6878407280e24e3e09632005b). Для обучения дополнительно нужны [веса ImageNet](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html). Проверка готовых моделей сохраняет результаты в `runs/check/`, новое обучение — в `runs/ucm/`. Зерно генератора — 42. Результаты могут немного отличаться на другом оборудовании.
 
-## Ограничения и данные
+## Ограничения
 
 Модель обучена на снимках сверху. Она может добавлять отсутствующие объекты, повторять фразы и ошибаться при подсчёте. Качество на обычных фотографиях и в новых регионах не проверялось.
-
-[Изображения UC Merced Land Use](https://www.tensorflow.org/datasets/catalog/uc_merced) получены из коллекции USGS National Map. Источник подписей — [работа Qu и соавторов](https://opus.lib.uts.edu.au/handle/10453/102567). Полный датасет загружается отдельно.
