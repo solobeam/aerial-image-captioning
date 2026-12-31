@@ -1,0 +1,46 @@
+{
+  "selected": "frozen",
+  "split_sizes": {
+    "train": 1680,
+    "validation": 210,
+    "test": 210
+  },
+  "unique_train_captions": 1838,
+  "test_refs_also_in_train": 939,
+  "test_images_with_seen_reference": 200,
+  "test_images": 210,
+  "metrics": {
+    "nearest": {
+      "bleu4": 78.84233092459282,
+      "rouge_l": 84.81594682651601,
+      "unique_captions": 109,
+      "seen_in_train": 210
+    },
+    "frozen": {
+      "bleu4": 76.24106573954694,
+      "rouge_l": 83.34677771987347,
+      "unique_captions": 131,
+      "seen_in_train": 192
+    },
+    "tuned": {
+      "bleu4": 77.2858702860313,
+      "rouge_l": 83.68052522405412,
+      "unique_captions": 137,
+      "seen_in_train": 189
+    },
+    "shuffled": {
+      "bleu4": 7.766260234197395,
+      "rouge_l": 24.419043022012247
+    }
+  },
+  "paired_rouge_l_vs_nearest": {
+    "delta": -1.4691691066425197,
+    "lower": -4.309149107562538,
+    "upper": 1.4800530974336872
+  },
+  "paired_rouge_l_tuned_minus_frozen": {
+    "delta": 0.33374750418065424,
+    "lower": -1.2044462546688546,
+    "upper": 1.9273244091867863
+  }
+}

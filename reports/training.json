@@ -1,0 +1,206 @@
+{
+  "revision": "393e3704f8b004c6878407280e24e3e09632005b",
+  "seed": 42,
+  "batch_size": 128,
+  "device": "mps",
+  "torch": "2.8.0",
+  "vocab_size": 308,
+  "parameters": 1619668,
+  "selected": "frozen",
+  "best": {
+    "frozen": {
+      "stage": "frozen",
+      "epoch": 10,
+      "train_nll": 0.2845267653465271,
+      "val_nll": 0.4423234760761261,
+      "decoder_lr": 0.00043892603305300713,
+      "cnn_lr": 0
+    },
+    "tuned": {
+      "stage": "tuned",
+      "epoch": 6,
+      "train_nll": 0.23434361815452576,
+      "val_nll": 0.4479380249977112,
+      "decoder_lr": 0.0001218572336597602,
+      "cnn_lr": 3.8519497029047316e-05
+    }
+  },
+  "history": [
+    {
+      "stage": "frozen",
+      "epoch": 1,
+      "train_nll": 2.1201462745666504,
+      "val_nll": 0.8208392858505249,
+      "decoder_lr": 0.0015,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 2,
+      "train_nll": 0.7647273540496826,
+      "val_nll": 0.5953776836395264,
+      "decoder_lr": 0.0014814466550145495,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 3,
+      "train_nll": 0.5800630450248718,
+      "val_nll": 0.5311011075973511,
+      "decoder_lr": 0.0014267169622477903,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 4,
+      "train_nll": 0.4950695335865021,
+      "val_nll": 0.49151095747947693,
+      "decoder_lr": 0.0013385552970263423,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 5,
+      "train_nll": 0.43490877747535706,
+      "val_nll": 0.48730897903442383,
+      "decoder_lr": 0.001221382453375463,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 6,
+      "train_nll": 0.38989901542663574,
+      "val_nll": 0.46045544743537903,
+      "decoder_lr": 0.0010810739669469933,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 7,
+      "train_nll": 0.3554339110851288,
+      "val_nll": 0.4621877670288086,
+      "decoder_lr": 0.0009246654911276729,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 8,
+      "train_nll": 0.3264227509498596,
+      "val_nll": 0.4548565745353699,
+      "decoder_lr": 0.0007600000000000002,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 9,
+      "train_nll": 0.30616557598114014,
+      "val_nll": 0.44637638330459595,
+      "decoder_lr": 0.0005953345088723275,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 10,
+      "train_nll": 0.2845267653465271,
+      "val_nll": 0.4423234760761261,
+      "decoder_lr": 0.00043892603305300713,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 11,
+      "train_nll": 0.26996445655822754,
+      "val_nll": 0.45019739866256714,
+      "decoder_lr": 0.0002986175466245373,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 12,
+      "train_nll": 0.2579527795314789,
+      "val_nll": 0.44545865058898926,
+      "decoder_lr": 0.00018144470297365824,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 13,
+      "train_nll": 0.2504337728023529,
+      "val_nll": 0.4429149925708771,
+      "decoder_lr": 9.328303775220994e-05,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "frozen",
+      "epoch": 14,
+      "train_nll": 0.24668094515800476,
+      "val_nll": 0.4429064691066742,
+      "decoder_lr": 3.8553344985450446e-05,
+      "cnn_lr": 0
+    },
+    {
+      "stage": "tuned",
+      "epoch": 1,
+      "train_nll": 0.278402715921402,
+      "val_nll": 0.4511297941207886,
+      "decoder_lr": 0.00035,
+      "cnn_lr": 8e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 2,
+      "train_nll": 0.2665240466594696,
+      "val_nll": 0.4492418169975281,
+      "decoder_lr": 0.0003374401228643623,
+      "cnn_lr": 7.771638597533862e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 3,
+      "train_nll": 0.2572128474712372,
+      "val_nll": 0.4536179006099701,
+      "decoder_lr": 0.0003016726188957803,
+      "cnn_lr": 7.121320343559644e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 4,
+      "train_nll": 0.24832887947559357,
+      "val_nll": 0.45503321290016174,
+      "decoder_lr": 0.0002481427663402398,
+      "cnn_lr": 6.148050297095272e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 5,
+      "train_nll": 0.23939085006713867,
+      "val_nll": 0.44940489530563354,
+      "decoder_lr": 0.000185,
+      "cnn_lr": 5.0000000000000016e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 6,
+      "train_nll": 0.23434361815452576,
+      "val_nll": 0.4479380249977112,
+      "decoder_lr": 0.0001218572336597602,
+      "cnn_lr": 3.8519497029047316e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 7,
+      "train_nll": 0.22845502197742462,
+      "val_nll": 0.4486648738384247,
+      "decoder_lr": 6.832738110421967e-05,
+      "cnn_lr": 2.878679656440358e-05
+    },
+    {
+      "stage": "tuned",
+      "epoch": 8,
+      "train_nll": 0.2244173139333725,
+      "val_nll": 0.45102405548095703,
+      "decoder_lr": 3.255987713563769e-05,
+      "cnn_lr": 2.22836140246614e-05
+    }
+  ]
+}
