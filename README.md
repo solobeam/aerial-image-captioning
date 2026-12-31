@@ -87,8 +87,6 @@ python -m captioning.evaluate
 
 The first benchmark downloads [UCM-Captions](https://huggingface.co/datasets/caglarmert/UCM-captions/tree/393e3704f8b004c6878407280e24e3e09632005b). Training also downloads [ImageNet weights](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html). Bundled evaluation writes to `runs/check/` and fresh training to `runs/ucm/`. Seed 42 is fixed. Results may vary across hardware.
 
-## Scope and credits
+## Limitations
 
 The model is specialized for overhead scenes. It can hallucinate objects, repeat phrases and miscount. Its scores do not establish reliability on new geographic regions or everyday photos.
-
-[UC Merced Land Use imagery](https://www.tensorflow.org/datasets/catalog/uc_merced) comes from the USGS National Map. Captions follow [Qu et al., *Deep semantic understanding of high resolution remote sensing image*](https://opus.lib.uts.edu.au/handle/10453/102567). The training corpus is fetched separately.
